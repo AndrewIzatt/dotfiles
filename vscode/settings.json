@@ -28,6 +28,34 @@
   // ==========================================
   // 3. Theme & Color Customizations
   // ==========================================
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": [
+          "source.sql keyword.other.DML.sql",
+          "source.sql keyword.other.DDL.create.II.sql"
+        ],
+        "settings": {
+          "foreground": "#C77D7D",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "source.sql constant.other.database-name.sql",
+        "settings": {
+          "foreground": "#F7DE80",
+          "fontStyle": ""
+        }
+      },
+      {
+        "scope": "source.sql constant.other.table-name.sql",
+        "settings": {
+          "foreground": "#6098CF",
+          "fontStyle": ""
+        }
+      }
+    ]
+  },
   "workbench.colorCustomizations": {
     // "editor.lineHighlightBackground": "#00000000",
     // "editor.lineHighlightBackground": "#ff0000",
