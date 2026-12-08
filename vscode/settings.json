@@ -33,11 +33,36 @@
       {
         "scope": [
           "source.sql keyword.other.DML.sql",
-          "source.sql keyword.other.DDL.create.II.sql"
+          "source.sql keyword.other.DDL.create.II.sql",
+          "source.sql keyword.other.create.sql",
+          "source.sql meta.drop.sql keyword.other.sql",
+          "source.sql keyword.other.sql"
         ],
         "settings": {
           "foreground": "#C77D7D",
           "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": [
+          "source.sql keyword.operator.logical.sql",
+          "source.sql keyword.control.sql"
+        ],
+        "settings": {
+          "foreground": "#569CD6",
+          "fontStyle": ""
+        }
+      },
+      {
+        "scope": [
+          "source.sql support.function.aggregate.sql",
+          "source.sql support.function.scalar.sql",
+          "source.sql support.function.sql",
+          "source.sql storage.type.sql"
+        ],
+        "settings": {
+          "foreground": "#4EC9B0",
+          "fontStyle": ""
         }
       },
       {
@@ -102,6 +127,14 @@
     {
       "before": ["<leader>", "c", "a"],
       "commands": ["editor.action.quickFix"]
+    },
+    {
+      "before": ["H"],
+      "after": ["^"]
+    },
+    {
+      "before": ["L"],
+      "after": ["$"]
     }
   ],
   // ==========================================
@@ -185,8 +218,6 @@
 
     // "editor.defaultFormatter": "ReneSaarsoo.sql-formatter-vsc"
   },
-  "sqlfluff.dialect": "tsql",
-  "sqlfluff.excludeRules": ["AM04", "CP02", "LT05"],
   "mssql.connectionGroups": [
     {
       "name": "ROOT",
