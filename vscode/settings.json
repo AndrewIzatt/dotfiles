@@ -215,14 +215,6 @@
     "editor.insertSpaces": false,
     "editor.tabSize": 4,
     "editor.detectIndentation": false
-
     // "editor.defaultFormatter": "ReneSaarsoo.sql-formatter-vsc"
-  },
-  "mssql.connectionGroups": [
-    {
-      "name": "ROOT",
-      "id": "ROOT"
-    }
-  ],
-  "window.newWindowProfile": "Work"
+  }
 }
